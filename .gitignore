@@ -10,7 +10,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # Environment variables
-.env
 
 # Optional npm cache directory
 .npm
@@ -49,3 +48,4 @@ branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
 .gitignore
+config.bat
